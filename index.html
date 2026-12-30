@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QueueTrace | Operating systems</title><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
+<body><main><nav><b>QueueTrace</b><span>Operating systems</span></nav>
+<h1>Trace the CPU timeline.</h1><p>Simulate CPU scheduling and compare waiting times across three algorithms.</p>
+<section><aside><h2>Workload</h2><label>Arrival, burst · one job per line<textarea rows="5" id="jobs">0, 7
+2, 4
+3, 1
+5, 3</textarea></label>
+<label>Algorithm<select id="mode"><option>Round Robin</option><option>FCFS</option><option>SJF</option></select></label>
+<label>Time quantum<input id="q" type="number" min="1" value="2"></label><button id="run">Run simulation</button><div role="alert" id="error"></div></aside>
+<article id="result" aria-live="polite"></article></section>
+<footer><span>Local processing · No uploads</span><span>QueueTrace / 1.0</span></footer></main></body></html>
